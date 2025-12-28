@@ -1,0 +1,95 @@
+# ==============================
+# Miscellaneous
+# ==============================
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# ==============================
+# IntelliJ / Android Studio
+# ==============================
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# ==============================
+# VS Code
+# ==============================
+.vscode/
+!.vscode/extensions.json
+
+# ==============================
+# Flutter / Dart / Pub
+# ==============================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+.pub-cache/
+build/
+
+# ==============================
+# Flutter build outputs
+# ==============================
+**/doc/api/
+**/.last_build_id
+
+# ==============================
+# Symbolication & Obfuscation
+# ==============================
+app.*.symbols
+app.*.map.json
+
+# ==============================
+# Android
+# ==============================
+android/.gradle/
+android/local.properties
+android/key.properties
+android/**/build/
+android/app/*.keystore
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# ==============================
+# iOS
+# ==============================
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/App.framework
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/Flutter/.last_build_id
+ios/Runner/GeneratedPluginRegistrant.*
+
+# ==============================
+# macOS
+# ==============================
+macos/Flutter/ephemeral/
+macos/Pods/
+
+# ==============================
+# Windows
+# ==============================
+windows/flutter/ephemeral/
+windows/**/build/
+
+# ==============================
+# Linux
+# ==============================
+linux/flutter/ephemeral/
+linux/**/build/
+
